@@ -1,5 +1,8 @@
 # Seq.Input.MSSql
 
+> [!IMPORTANT]
+> This repository has been archived on December 18th, 2026.
+
 A Seq custom input that pulls messages from SQL tables.
 
 ## Getting started
